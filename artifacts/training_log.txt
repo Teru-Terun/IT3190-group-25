@@ -1,0 +1,20 @@
+raw      Logistic Regression  CV BA=0.5074
+raw      Random Forest        CV BA=0.4980
+raw      SVM                  CV BA=0.4993
+raw      XGBoost              CV BA=0.4903
+raw      Neural Network       CV BA=0.5108
+relative Logistic Regression  CV BA=0.5210
+relative Random Forest        CV BA=0.5012
+relative SVM                  CV BA=0.5006
+relative XGBoost              CV BA=0.5016
+relative Neural Network       CV BA=0.4989
+raw / Logistic Regression: test BA=0.4941 AUC=0.4940
+raw / Random Forest: test BA=0.5214 AUC=0.5249
+raw / SVM: test BA=0.5000 AUC=0.4715
+raw / XGBoost: test BA=0.5059 AUC=0.5197
+raw / Neural Network: test BA=0.5073 AUC=0.5179
+relative / Logistic Regression: test BA=0.4972 AUC=0.5011
+relative / Random Forest: test BA=0.5102 AUC=0.5150
+relative / SVM: test BA=0.5037 AUC=0.5072
+relative / XGBoost: test BA=0.5242 AUC=0.5311
+relative / Neural Network: test BA=0.5036 AUC=0.4973

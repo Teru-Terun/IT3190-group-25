@@ -1,0 +1,13 @@
+test_asof_and_split (__main__.TestData.test_asof_and_split) ... ok
+test_bundle (__main__.TestData.test_bundle) ... ok
+test_labels_and_window (__main__.TestData.test_labels_and_window) ... ok
+test_no_future_feature_dependency (__main__.TestData.test_no_future_feature_dependency) ... ok
+test_pipeline (__main__.TestData.test_pipeline) ... ok
+test_retrain_threshold (__main__.TestData.test_retrain_threshold) ... ok
+test_update_transaction (__main__.TestData.test_update_transaction) ... ok
+test_zip_reject (__main__.TestData.test_zip_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.867s
+
+OK

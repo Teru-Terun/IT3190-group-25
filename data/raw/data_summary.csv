@@ -1,0 +1,5 @@
+﻿File,So dong,Tu ngay,Den ngay,Cot gia tri
+gold.csv,4767,2008-01-02,2026-12-11,"Open, High, Low, GoldClose, Volume"
+dxy.csv,4768,2008-01-02,2026-12-11,"Open, High, Low, DXYClose, Volume"
+oil.csv,9147,1987-05-20,2026-12-08,OilPrice
+fed_rate.csv,26461,1954-07-01,2026-12-10,FedRate
